@@ -1,5 +1,14 @@
 # swVehicles
 
+Features:
+- Vehicle List
+- Films for vehicle
+- Cart feature by vehicle only (Quantity/Total - no full implementation)
+- Add Vehicle form (form only, doesn't actually save)
+- Subscribe form
+- User profile form
+- CSS styles (no Bootstrap)
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.5.
 
 ## Development server
